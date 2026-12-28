@@ -120,5 +120,8 @@ Through this Project, I worked on:
 Conclusion
 This project demonstrates an end-to-end data analytics workflow, starting from API-based data collection and ending with an interactive Power BI to explore stock market performance, price trends, trading activity, and risk indicators.
 
+Dashboard:
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/fa53e31d-ac21-4157-82d7-92dc2c32fec2" />
+
 
  
